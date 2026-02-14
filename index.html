@@ -55,16 +55,3 @@
     </script>
 </body>
 </html>
-```
-
-Note the `mode: "no-cors"` — this is important because Zapier's webhook won't return CORS headers, so a normal fetch would fail in the browser.
-
-**3. Enable GitHub Pages**
-
-- Go to your repo's **Settings** → **Pages**
-- Under "Source", select **Deploy from a branch**
-- Choose **main** branch and **/ (root)**
-- Click **Save**
-
-After a minute or two, your page will be live at:
-```
